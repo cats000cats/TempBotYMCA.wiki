@@ -14,19 +14,20 @@ Commands also have different aliases they can go by, so one can use a commands a
 
 Arguments are shown as `<commandName>`.
 
-Optional arguments are shown as `[optionalArgumentHere]`
+Optional arguments are shown as `[<optionalArgumentHere>]`
 
 Arguments ending with `...` can take multiple values. 
-For example the command `.RCS [users...]` can take multiple usernames the bot should @.
+For example the command `.RCS [<users...>]` can take multiple usernames the bot should @.
 
-Arguments with default values are shown as `[defaultArgument=defaultValue]`
+Arguments with default values are shown as `[<defaultArgument=defaultValue>]`
 
 ## Quick Navigation
-
+ 
 [Commands](#commands)   
 [Currency](#currency)   
 [Delay](#delay)   
 [Discord](#discord)   
+[FAQ](#faq)   
 [HelpImNew](#helpimnew)   
 [LeaderboardMostGrabbed](#leaderboardmostgrabbed)   
 [LeaderboardMostLiked](#leaderboardmostliked)   
@@ -41,9 +42,10 @@ Arguments with default values are shown as `[defaultArgument=defaultValue]`
 [MyTotalGrabs](#mytotalgrabs)   
 [MyTotalLikes](#mytotallikes)   
 [NextStream](#nextstream)   
-[NextUpdate](#nextupdate)   
 [RCS](#rcs)   
 [Roll](#roll)   
+[Rules](#rules)   
+[Version](#version)  
 [WaitListPosition](#waitlistposition)   
 [WhatsBlackListed](#whatsblacklisted)   
 [YouTube](#youtube)   
@@ -52,9 +54,9 @@ Arguments with default values are shown as `[defaultArgument=defaultValue]`
 
 ### Commands 
 
-_Aliases: [Commands, cm]_
+__Aliases__: [_Commands, cmds, cm_]
 
-Usage: `.Commands [taggedUsers...]`
+__Usage__: `.Commands [<taggedUsers...>]`
 
 Lists all commands that normal users can call. Note that this does not mean all of the commands _arguments_ may be used by normal users.
 
@@ -67,9 +69,9 @@ Lists all commands that normal users can call. Note that this does not mean all 
 
 ### Currency
 
-_Aliases: [Currency, Points]_
+__Aliases__: [_Currency, Points_]
 
-Usage: `.Currency [taggedUsers...]`
+__Usage__: `.Currency [<taggedUsers...>]`
 
 Describes the currency that room users, how one can earn it, and what one can do with it.
 
@@ -82,9 +84,9 @@ Describes the currency that room users, how one can earn it, and what one can do
 
 ### Delay
 
-_Aliases: [Delay]_
+__Aliases__: [_Delay_]
 
-Usage: `.Delay <amount>`
+__Usage__: `.Delay <amount>`
 
 Moves the user back in the waitlist `<amount>` spots. The user must be in the waitlist for the command to work. If one would delay an amount that would cause them to be positioned at a spot greater than the current waitlist size, the user will be placed at the end. In the case the user specifies zero for `<amount>`, or if they are already at the end of the waitlist, nothing will happen. __When one successfully calls this command they will not be able to delay again for 60 minutes__. If one tries to delay when the command is still on cooldown, the amount of time until the user can successfully delay again will be displayed.
 
@@ -97,9 +99,9 @@ Moves the user back in the waitlist `<amount>` spots. The user must be in the wa
 
 ### Discord
 
-_Aliases: [Discord]_
+__Aliases__: [_Discord_]
 
-Usage: `.Discord [taggedUsers...]`
+__Usage__: `.Discord [<taggedUsers...>]`
 
 Displays the link of the discord server that a majority of members in _The YCMA_ use.
 
@@ -110,11 +112,26 @@ Displays the link of the discord server that a majority of members in _The YCMA_
 `.Discord @user1 @user2` - Displays the link of the discord server and tags _user1_ and _user2_ instead of the caller.
 
 
+### FAQ
+
+__Aliases__: [_FAQ_]
+
+__Usage__: `.FAQ [<taggedUsers...>]`
+
+Displays a link to [the FAQs.](Commands#FAQ)
+
+##### Examples
+
+`.FAQ` - Links answers to FAQs and tags the calling user.
+
+`.FAQ @user1 @user2` - Lists FAQs and tags _user1_ and _user2_ instead of the caller.
+
+
 ### HelpImNew
 
-_Aliases: [HelpImNew, HIN, Help]_
+__Aliases__: [_HelpImNew, HIN, Help, H_]
 
-Usage: `.HelpImNew [taggedUsers...]`
+__Usage__: `.HelpImNew [<taggedUsers...>]`
 
 Displays links and various information that new users to PlugDJ or _The YMCA_ may find helpful. This includes links for navigating PlugDJs UI, the rules for _The YMCA_, and a recommendation to install [RCS](https://rcs.radiant.dj/).
 
@@ -127,9 +144,9 @@ Displays links and various information that new users to PlugDJ or _The YMCA_ ma
 
 ### LeaderboardMostGrabbed
 
-_Aliases: [LeaderboardMostGrabbed, LMG]_
+__Aliases__: [_LeaderboardMostGrabbed, LMG_]
 
-Usage: `.LeaderboardMostGrabbed [taggedUsers...]`
+__Usage__: `.LeaderboardMostGrabbed [<taggedUsers...>]`
 
 Lists the top three users in descending order who hold the record for an individual songs having the most grabs during a single play.
 It is highly recommended one plays a song on stream for a chance to get on this leaderboard.
@@ -143,9 +160,9 @@ It is highly recommended one plays a song on stream for a chance to get on this 
 
 ### LeaderboardMostLiked
 
-_Aliases: [LeaderboardMostLiked, LML]_
+__Aliases__: [_LeaderboardMostLiked, LML_]
 
-Usage: `.LeaderboardMostLiked [taggedUsers...]`
+__Usage__: `.LeaderboardMostLiked [<taggedUsers...>]`
 
 Lists the top three users in descending order who hold the record for an individual songs having the most likes during a single play.
 It is highly recommended one plays a song on stream in for a chance to get on this leaderboard.
@@ -159,9 +176,9 @@ It is highly recommended one plays a song on stream in for a chance to get on th
 
 ### LeaderboardPoints
 
-_Aliases: [LeaderboardPoints, LP, LeaderboardCurrency, LC]_
+__Aliases__: [_LeaderboardPoints, LP, LeaderboardCurrency, LC_]
 
-Usage: `.LeaderboardPoints [taggedUsers...]`
+__Usage__: `.LeaderboardPoints [<taggedUsers...>]`
 
 Lists the top three users in descending order who currently hold the most points in _The YMCA_
 
@@ -174,9 +191,9 @@ Lists the top three users in descending order who currently hold the most points
 
 ### LeaderboardTotalGrabs
 
-_Aliases: [LeaderboardTotalGrabs, LTG]_
+__Aliases__: [_LeaderboardTotalGrabs, LTG_]
 
-Usage: `.LeaderboardTotalGrabs [taggedUsers...]`
+__Usage__: `.LeaderboardTotalGrabs [<taggedUsers...>]`
 
 Lists the top three users in descending order who hold the record for the most cumulative amount of grabs over all their played songs.
 
@@ -189,9 +206,9 @@ Lists the top three users in descending order who hold the record for the most c
 
 ### LeaderboardTotalLikes
 
-_Aliases: [LeaderboardTotalLikes, LTL]_
+__Aliases__: [_LeaderboardTotalLikes, LTL_]
 
-Usage: `.LeaderboardTotalLikes [taggedUsers...]`
+__Usage__: `.LeaderboardTotalLikes [<taggedUsers...>]`
 
 Lists the top three users in descending order who hold the record for the most cumulative amount of likes over all their played songs.
 
@@ -202,11 +219,26 @@ Lists the top three users in descending order who hold the record for the most c
 `.LeaderboardTotalLikes @user1 @user2` - Displays the total likes leaderboard and tags _user1_ and _user2_ instead of the caller.
 
 
+### MaxSongLength
+
+__Aliases__: [_MaxSongLength, MSL_]
+
+__Usage__: `.MaxSongLength [<taggedUsers...>]`
+
+Displays the current maximum song length. This is usually seven minutes.
+
+##### Examples
+
+`.MaxSongLength` - Displays the max song length and tags the calling user.
+
+`.MaxSongLength @user1 @user2` - Displays the max song length and tags _user1_ and _user2_ instead of the caller.
+
+
 ### MrTLexify
 
-_Aliases: [MrTLexify, LexInfo]_
+__Aliases__: [_MrTLexify, LexInfo_]
 
-Usage: `.MrTLexify [taggedUsers...]`
+__Usage__: `.MrTLexify [<taggedUsers...>]`
 
 Displays links to MrTLexify's various social media platforms, including Twitch, Twitter, and his two youtube channels.
 
@@ -219,9 +251,9 @@ Displays links to MrTLexify's various social media platforms, including Twitch, 
 
 ### MyMostGrabbed
 
-_Aliases: [MyMostGrabbed, MMG]_
+__Aliases__: [_MyMostGrabbed, MMG_]
 
-Usage: `.MyMostGrabbed`
+__Usage__: `.MyMostGrabbed`
 
 Displays the maximum number of grabs the user has had at once, as well as the song they played at the time. 
 The bot will notify the user if they have not played a song before to display as their most grabbed.
@@ -233,9 +265,9 @@ The bot will notify the user if they have not played a song before to display as
 
 ### MyMostLiked
 
-_Aliases: [MyMostLiked, MML]_
+__Aliases__: [_MyMostLiked, MML_]
 
-Usage: `.MyMostLiked`
+__Usage__: `.MyMostLiked`
 
 Displays the maximum number of likes the user has had at once, as well as the song they played at the time. 
 The bot will notify the user if they have not played a song before to display as their most liked.
@@ -247,9 +279,9 @@ The bot will notify the user if they have not played a song before to display as
 
 ### MyPoints
 
-_Aliases: [MyPoints, MP, MyCurrency, MC]_
+__Aliases__: [_MyPoints, MP, MyCurrency, MC_]
 
-Usage: `.MyPoints`
+__Usage__: `.MyPoints`
 
 Displays the number of points the user currently has.
 
@@ -260,9 +292,9 @@ Displays the number of points the user currently has.
 
 ### MyStats
 
-_Aliases: [MyStats, MS]_
+__Aliases__: [_MyStats, MS_]
 
-Usage: `.MyStats`
+__Usage__: `.MyStats`
 
 Displays a summary of the users stats. This includes their current points, total grabs, most grabbed amount, total likes, and most liked amount.
 
@@ -273,9 +305,9 @@ Displays a summary of the users stats. This includes their current points, total
 
 ### MyTotalGrabs
 
-_Aliases: [MyTotalGrabs, MTG]_
+__Aliases__: [_MyTotalGrabs, MTG_]
 
-Usage: `.MyTotalGrabs`
+__Usage__: `.MyTotalGrabs`
 
 Displays the total number of grabs the user has had.
 
@@ -286,9 +318,9 @@ Displays the total number of grabs the user has had.
 
 ### MyTotalLikes
 
-_Aliases: [MyTotalLikes, MTL]_
+__Aliases__: [_MyTotalLikes, MTL_]
 
-Usage: `.MyTotalLikes`
+__Usage__: `.MyTotalLikes`
 
 Displays the total number of likes the user has had.
 
@@ -299,11 +331,14 @@ Displays the total number of likes the user has had.
 
 ### NextStream
 
-_Aliases: [NextStream, NS]_
+__Aliases__: [_NextStream, NS_]
 
-Usage: `.NextStream [taggedUsers...]`
+__Usage__: `.NextStream [<taggedUsers...>]`
 
-Displays when the next MrTLexify stream will occur if it is known. Note that this command may not always be 100% up to date with the latest information.
+Displays when the next MrTLexify stream will occur if it is known.
+If a time is found within the title, an ETA until that time will be displayed.
+Note that this command may not always be 100% up to date with the latest information.
+
 
 ##### Examples
 
@@ -314,9 +349,9 @@ Displays when the next MrTLexify stream will occur if it is known. Note that thi
 
 ### RCS
 
-_Aliases: [RCS]_
+__Aliases__: [_RCS_]
 
-Usage: `.RCS [taggedUsers...]`
+__Usage__: `.RCS [<taggedUsers...>]`
 
 Displays the link to download (RCS)[https://rcs.radiant.dj/].
 
@@ -329,9 +364,9 @@ Displays the link to download (RCS)[https://rcs.radiant.dj/].
 
 ### Roll
 
-_Aliases: [Roll]_
+__Aliases__: [_Roll_]
 
-Usage: `.Roll [taggedUsers...]`
+__Usage__: `.Roll [<taggedUsers...>]`
 
 Displays a random number between 1 and 6.
 
@@ -342,11 +377,26 @@ Displays a random number between 1 and 6.
 `.Roll @user1 @user2` - Displays a number and tags _user1_ and _user2_ instead of the caller.
 
 
+### Rules
+
+__Aliases__: [_Rules_]
+
+__Usage__: `.Rules [<taggedUsers...>]`
+
+Displays a link to [this page](Home#rules) which lists the rules.
+
+##### Examples
+
+`.Rules` - Displays a link to the rules and tags the calling user.
+
+`.Rules @user1 @user2` - Displays a link to the rules and tags _user1_ and _user2_ instead of the caller.
+
+
 ### WaitListPosition
 
-_Aliases: [WaitListPosition, WLP, QueuePosition, QP]_
+__Aliases__: [_WaitListPosition, WLP, QueuePosition, QP_]
 
-Usage: `.WaitListPosition`
+__Usage__: `.WaitListPosition`
 
 Diplays the users current position in the waitlist, and a rough estimate of long it will be until the current user can DJ.
 
@@ -355,11 +405,26 @@ Diplays the users current position in the waitlist, and a rough estimate of long
 `.WaitListPosition` - Displays ones waitlist position and tags the calling user.
 
 
+### Version
+
+__Aliases__: [_Version_]
+
+__Usage__: `.Version [<taggedUsers...>]`
+
+Displays the current version of the bot via `<major>.<minor>.<patch>` syntax. Displays link to the bots change log and future updates pages.
+
+##### Examples
+
+`.Version` - Shows bot version information and tags the calling user.
+
+`.Version @user1 @user2` - Shows bot version information and tags _user1_ and _user2_ instead of the caller.
+
+
 ### WhatsBlackListed
 
-_Aliases: [WhatsBlackListed, WBL]_
+__Aliases__: [_WhatsBlackListed, WBL_]
 
-Usage: `.WhatsBlackListed [taggedUsers...]`
+__Usage__: `.WhatsBlackListed [<taggedUsers...>]`
 
 Displays a link to a list songs that are currently blacklisted. Note the list may not be 100% up to date.
 
@@ -372,9 +437,9 @@ Displays a link to a list songs that are currently blacklisted. Note the list ma
 
 ### YouTube
 
-_Aliases: [YouTube, YT]_
+__Aliases__: [_YouTube, YT_]
 
-Usage: `.YouTube [taggedUsers...]`
+__Usage__: `.YouTube [<taggedUsers...>]`
 
 Displays links to videos that solve common issues relating to adding / playing Youtube videos on PlugDJ. 
 This includes videos for creating a Youtube API, changing an API, and for fixing an API.

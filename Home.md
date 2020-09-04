@@ -2,7 +2,7 @@
 
 Welcome to the documentation home for The YMCA, the PlugDJ community run by MrTLexify.
 
-## Rules
+## Rules 
 
 ### Songs
 
@@ -37,7 +37,7 @@ Use [this link](https://chrome.google.com/webstore/detail/radiant-community-exte
 
 ### Why did my song get skipped?
 
-A song will get skipped if its more than 7:00, on the blacklist, or was recently played. [See the rules for more detail.](Rules)
+A song will get skipped if its more than the rooms max time limit (usually 7:00), on the blacklist, or was recently played. [See the rules for more detail.](#rules)
 
 ### Why cant I add songs from youtube?
 
@@ -54,6 +54,9 @@ If won, a roulette will move you up a random number of spots, and a lottery will
 
 ## The YMCA Bot
 
-The YMCA's bot is __stxphbot__. Unlike most rooms, the bots commands are prefixed by the `.` chracter.
+The YMCA's bot is __stxphbot__. Unlike most rooms, the bots commands are prefixed by the `.` character.
 
-See [this](Commands) page for a list of commands all users can call.
+See the [commands page](Commands) for a list of commands all users can call.  
+See the [staff commands page](StaffCommands) page for a list of commands staff can use.  
+See the [upcoming features](UpcomingFeatures) page for a list of upcoming features for the bot.  
+See the [change log](ChangeLog) page for the bot's previous versions and changes.  
