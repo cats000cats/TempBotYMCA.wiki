@@ -48,10 +48,10 @@ Have ideas not listed here? Let a staff member know, and they may be added.
     - Possible Rewards
         - Skip to #10 in waitlist
         - Delay cooldown reset
-        - Non animated name.
+        - Custom colored non animated name.
         - Custom or semi-custom badge (not to be confused with icon)
         - Slight change in chat color?
-        - Custom emote?
+        - Custom emote(s)?
     - Would provide good synergy with the competitions feature.
     - Ability to gift points to others.
     
