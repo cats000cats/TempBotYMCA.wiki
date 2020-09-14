@@ -12,6 +12,7 @@ Welcome to the documentation home for The YMCA, the PlugDJ community run by MrTL
 * Recently played songs (those on the DJ History) will be skipped.
 * Perk jingles and their remixes are banned. One can be temporarily banned from the booth or from the YMCA for playing them.
 * 8d audio is not allowed and will be skipped.
+* Do not play obnoxiously loud songs. Check with staff if you are unsure about the song in question.
 
 ### Chat
 
