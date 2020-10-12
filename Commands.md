@@ -23,11 +23,13 @@ Arguments with default values are shown as `[<defaultArgument=defaultValue>]`
 
 ## Quick Navigation
  
+[AfkKickTime](#afkkicktime)     
 [Commands](#commands)   
 [Currency](#currency)   
 [Delay](#delay)   
 [Discord](#discord)   
 [FAQ](#faq)   
+[Gang](#gang)   
 [HelpImNew](#helpimnew)   
 [LeaderboardMostGrabbed](#leaderboardmostgrabbed)   
 [LeaderboardMostLiked](#leaderboardmostliked)   
@@ -45,12 +47,30 @@ Arguments with default values are shown as `[<defaultArgument=defaultValue>]`
 [RCS](#rcs)   
 [Roll](#roll)   
 [Rules](#rules)   
+[SongCooldownTime](#songcooldowntime)   
+[SongInfo](#songinfo)   
 [Version](#version)  
 [WaitListPosition](#waitlistposition)   
 [WhatsBlackListed](#whatsblacklisted)   
 [YouTube](#youtube)   
 
-## Commands
+## Global Commands
+
+### AfkKickTime
+
+__Aliases__: [_AfkKickTime, AKT, AFK, AfkTime, AT_]
+
+__Usage__: `.AfkKickTime [<taggedUsers...>]`
+
+Displays the maximum duration a user can be afk for.
+If afk kicking has been disabled, a message will be displayed stating as such instead of the maximum duration. 
+
+##### Examples
+
+`.AfkKickTime` - Displays the maximum afk duration and tags the calling user.
+
+`.AfkKickTime @user1 @user2` - Displays the maximum afk duration and tags _user1_ and _user2_ instead of the caller.
+
 
 ### Commands 
 
@@ -125,6 +145,19 @@ Displays a link to [the FAQs.](Commands#FAQ)
 `.FAQ` - Links answers to FAQs and tags the calling user.
 
 `.FAQ @user1 @user2` - Lists FAQs and tags _user1_ and _user2_ instead of the caller.
+
+
+### Gang
+
+__Aliases__: [_Gang_]
+
+__Usage__: `.Gang`
+
+Are you a member of Jellyfish Gang? Only the coolest people are...
+
+##### Examples:
+
+`.Gang` - States one's affiliation with the Jellyfish Gang.
 
 
 ### HelpImNew
@@ -390,6 +423,53 @@ Displays a link to [this page](Home#rules) which lists the rules.
 `.Rules` - Displays a link to the rules and tags the calling user.
 
 `.Rules @user1 @user2` - Displays a link to the rules and tags _user1_ and _user2_ instead of the caller.
+
+
+### Roll
+
+__Aliases__: [_Roll_]
+
+__Usage__: `.Roll [<taggedUsers...>]`
+
+Displays a random number between 1 and 6.
+
+##### Examples
+
+`.Roll` - Displays a number and tags the calling user.
+
+`.Roll @user1 @user2` - Displays a number and tags _user1_ and _user2_ instead of the caller.
+
+
+### SongCooldownTime
+
+__Aliases__: [_SongCooldownTime, SCT_]
+
+__Usage__: `.SongCooldownTime [<taggedUsers...>]`
+
+Displays the duration that must pass in order to play a song again.
+If song cooldowns have been disabled, a message will be displayed stating as such instead of the duration. 
+
+##### Examples
+
+`.SongCooldownTime` - Displays song cooldown information and tags the calling user.
+
+`.SongCooldownTime @user1 @user2` - Displays song cooldown information and tags _user1_ and _user2_ instead of the caller.
+
+
+### SongInfo
+
+__Aliases__: [_SongInfo, SI_]
+
+__Usage__: `.SongInfo [<taggedUsers...>]`
+
+Displays information about the song currently playing, such as its id, when it was last played, who played it last, how many times it's been played, and who played it first.
+Note that the first person to play a song only started being tracked in v1.2
+
+##### Examples
+
+`.SongInfo` - Displays information about the song currently playing and tags the calling user.
+
+`.SongInfo @user1 @user2` - Displays information about the song currently playing and tags _user1_ and _user2_ instead of the caller.
 
 
 ### WaitListPosition

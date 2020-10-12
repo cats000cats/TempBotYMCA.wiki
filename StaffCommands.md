@@ -21,15 +21,23 @@ For example the command `.RCS [<users...>]` can take multiple usernames the bot 
 
 Arguments with default values are shown as `[<defaultArgument=defaultValue>]`
 
+Arguments that can take multiple variations of a value are show as `<possibility1>|<possibility2>`
+
 ## Quick Navigation
 
 [Blacklist](#blacklist)  
 [CancelLuckGame](#cancelluckgame)  
 [Lottery](#lottery)  
 [Roulette](#roulette)  
+[SetAfkKick](#setafkkick)   
+[SetAfkKickTime](#setafkkicktime)   
+[SetAutoHint](#setautohint)  
 [SetMaxSongLength](#setmaxsonglength)  
 [SetNextStream](#setnextstream)  
-[Skip](#skip)
+[SetNoSongCooldownBefore](#setnosongcooldownbefore)  
+[SetSongCooldowns](#setsongcooldowns)  
+[SetSongCooldownTime](#setsongcooldowntime)  
+[Skip](#skip)   
 
 ## Commands
 
@@ -115,6 +123,71 @@ Use `.cancelLuckGame` to cancel an existing roulette or lottery.
 `.Roulette -1` - Starts a roulette with a length of 5 minutes, since the input is invalid.
 
 
+### SetAfkKick
+
+Aliases: [_SetAfkKick_]
+
+Rank: _Manager_
+
+Usage: `.SetAfkKick on|off`
+
+Enables or disables banning users from the booth if they've been AFK in the waitlist for too long.
+
+##### Examples
+
+`.SetAfkKick on` - Enables afk kicking. Users will no longer be kicked.   
+`.SetAfkKick off` - Disables afk kicking. Songs can be played frequently and the bot will not auto skip them.
+
+
+### SetAfkKickTime
+
+Aliases: [_SetAfkKickTime_]
+
+Rank: _Manager_
+
+Usage: `.SetAfkKickTime <seconds>|<timeUnits...>`
+
+Sets the maximum amount of time one can be AFK for before they get banned from the booth.
+The time must be between one hour and one week.
+
+##### Examples
+
+`.SetAfkKickTime 3600` - Sets the afk kick time, using the `<seconds>` version of the parameter.   
+`.SetAfkKickTime 3d 4h 5s` - Sets the afk kick time as three days, four hours, and five seconds. 
+This uses the `<timeUnits>` version of the parameter.
+
+
+### SetAutoHint
+
+Aliases: [_SetAutoHint_]
+
+Rank: _Manager_
+
+Usage: `.SetAutoHint on|off`
+
+Enables or disables the bot from giving hints related to the server every five minutes.
+
+##### Examples
+
+`.SetAutoHint on` - Allows the bot to give hints.   
+`.SetAutoHint off` - Disables the bot from giving hints. 
+
+
+### SetDjCycle
+
+Aliases: [_SetDjCycle, DjCycle, SetCycle, Cycle_]
+
+Rank: _Manager_
+
+Usage: `.SetDjCycle on|off`
+
+Enables or disabled DJ Cycle. If one tries to set the cycle to its current state, a response will indicate as such.
+
+##### Examples
+
+`.SetDjCycle ON` - Enables DJ cycle.   
+`.SetDjCycle off` - Disables DJ cycle.
+
 ### SetMaxSongLength
 
 __Aliases__: [_SetMaxSongLength_]
@@ -158,17 +231,72 @@ In the case where both "Today" and a date are in `<DisplayText>`, the date will 
 
 ##### Examples
 
-`.SetNextStream Next Stream is on Sept 1st 2020 1:00 PM` - Sets the next stream display text. A time of Sep 1st 1:00 PM PST is extracted.
+`.SetNextStream Next Stream is on Sept 1st 2020 1:00 PM` - Sets the next stream display text. A time of Sep 1st 1:00 PM PST is extracted.   
+`.SetNextStream Round 100 Today 2 PM` - Sets the next stream display text. A time of the current date, 2:00 PM is extracted.   
+`.SetNextStream Stream later today` - Sets the next stream display text. No time is extracted.   
 
-`.SetNextStream Round 100 Today 2 PM` - Sets the next stream display text. A time of the current date, 2:00 PM is extracted.
 
-`.SetNextStream Stream later today` - Sets the next stream display text. No time is extracted.
+### SetNoSongCooldownBefore
+
+Aliases: [_SetNoSongCooldownBefore_]
+
+Rank: _Bouncer_
+
+Usage: `.SetNoSongCooldownBefore <seconds>|<Date>|Now`
+
+Sets a moment in time where, if songs were last played before that moment, they can be played again, 
+even if their cooldown wouldn't normally allow.
+This should be used for when streams start, so even if a song was played just before stream it can be played again.
+The `<Date>` argument assumes the current year.
+The `<seconds>` argument takes the number of seconds after the Unix epoch. It must be a number greater than zero.
+One cannot use a date in the future.
+
+##### Examples
+
+`.SetNoSongCooldownBefore 10` - Soft resets cooldowns played 10 seconds after the Unix epoch.
+`.SetNoSongCooldownBefore Sept 21st 8:00 PM PST` - Soft resets cooldowns played before Sept 21, 8:00 PM PST.
+`.SetNoSongCooldownBefore NOW` - Soft resets cooldowns played before the command was called.
+
+
+### SetSongCooldowns
+
+Aliases: [_SetSongCooldowns_]
+
+Rank: _Manager_
+
+Usage: `.SetSongCooldowns on|off`
+
+Enables or disables song cooldowns.
+
+##### Examples
+
+`.SetSongCooldowns on` - Enables song cooldowns. Songs will be skipped if they are played too frequently.
+`.SetSongCooldowns off` - Disables song cooldowns. Songs can be played frequently and the bot will not auto skip them.
+
+
+### SetSongCooldownTime
+
+Aliases: [_SetSongCooldownTime_]
+
+Rank: _Manager_
+
+Usage: `.SetSongCooldownTime <seconds>|<timeUnits...>`
+
+Sets the amount of time that must pass before a song can be played again.
+The time must be between one hour and one week.
+
+##### Examples
+
+`.SetSongCooldownTime 3600` - Sets the song cooldown time as an hour, using the `<seconds>` version of the parameter.
+`.SetSongCooldownTime 3d 4h 5s` - Sets the song cooldown time as three days, four hours, and five seconds. 
+This uses the `<timeUnits>` version of the parameter.
+
 
 ### Skip
 
 Aliases: [_Skip_]
 
-Rank: _Resident DJ_
+Rank: _Bouncer_
 
 Usage: `.Skip`
 

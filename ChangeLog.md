@@ -3,6 +3,62 @@
 Note that the history only includes major and minor versions.
 Patch versions will not be displayed.
  
+## 1.2
+
+### New Features
+
+- Users will now be banned from the booth if they are afk for more than 3.5 hours.
+    - A warning will be given 15 minutes before the user is banned from the booth.
+    - Talking, leaving the room, or joining the room automatically unban the user from the booth.
+        - This will NOT interfere with regular booth bans.
+        - Afk messages will not count towards resetting the afk timer.
+    - Managers+ will __NOT__ be kicked for being AFK for extended periods of time.
+    - Managers+ can set the max AFK time via `.SetMaxAfkTime`.
+    - Managers+ can disable / enable AFK kicking via `.SetAfkKick off|on`
+- Songs now have a cooldown of 6 hours.
+    - If a user plays a song that is on cooldown, they will be moved to the #5 spot in the waitlist
+        - If they play another song on cooldown a second time in a row, they will simply be skipped.
+    - Songs auto skipped by the bot will not reset cooldown time.
+    - Managers+ can use the `SetNoCooldownBefore` command to "soft reset" cooldowns.
+    - Managers+ can set the cooldown time via `.SetSongCooldownTime`
+        - This time can be queried by anyone with `.SongCooldownTime`
+    - Managers+ can disable / enable song cooldowns via `.SetSongCooldowns on|off`
+- The bot will now display a fact about the server every 5 minutes, provided people are currently talking in chat.
+    - Managers+ can disable / enable this via `.SetAutoHint on|off`
+- The bot will now greet users who name change from NEWUSER with a welcome message and a link to UI help, the rules, and commands.    
+- Songs whose title imply 8d audio will automatically be skipped.
+- One can now query the current song's information with `.SongInfo`
+    - Displays number of times the song has been played
+    - Displays who last played the song
+    - Displays when it was last played
+    - Displays how many times it has been played
+    - Displays who first played the song (Tracking starts with this update)
+- Duration output is now in the format `<days>d <hours>h <minutes>m <seconds>s` instead of `<days>:<hours>:<minutes>:<seconds>`
+- `.SetDjCycle` can now be used to enable or disable Dj Cycle.
+- `.Gang` returns :)
+
+##### Global Commands Added
+
+`SongCooldownTime` `AfkKickTime`  `SongInfo`  `Gang`
+
+##### Staff Commands Added
+
+`SetSongCooldowns` `SetSongCooldownTime`  `SetAfkKick`  `SetAfkKickTime`  `SetAutoHint`  `SetNoCooldownBefore`  `SetDjCycle` 
+
+### Changes
+
+- Informative commands (ones that you can @ at others) now all have a cooldown of three seconds.
+    - This is intended to reduce spam from multiple people doing the commands at once to help someone.
+- `WhatsBlackListed` now points to an update blacklist.
+- `.RCS` now has a link directly to the chrome extension.
+- `.Youtube` now has a link to tampermonkey tutorial.
+- `.Skip` call permission has been changed from RDJ to Bouncer.
+- All informative commands (Those you can @ others with) now have a cooldown of 3 seconds.
+
+##### Commands Changed
+
+`.Commands` `.Help` `.Delay`   `.WhatsBlackListed`   `.RCS`   `.YouTube`
+ 
 ## 1.1
 
 ### New Features

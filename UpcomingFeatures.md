@@ -2,48 +2,43 @@
 
 Have ideas not listed here? Let a staff member know, and they may be added.
 
-## Planned For  v1.2
-
-- ##### Waitlist AFK Kick 
-    
-    - Will be kicked if in waitlist for more than 4 hours without speaking.
-    - Prompt will be given after 4 to talk within the next 15 minutes.
-        - User will be __permanently banned__ from the booth if they dont talk in this time.
-            - Afk messages will not work.
-        - User will be unbanned from the waitlist the next time they talk.
-            - This is separate from a classic booth ban. 
-    - The AFK and prompt time will both be dynamically settable. 
-            
-- ##### Song Cooldowns
-    
-    - Songs will have a 5 or 6 hour cooldown before they can be played again.
-        - This isn't as bad as it seems, as there are many versions of a single song.
-    - The cooldown will be able to be soft reset for streams.
-    - These will be configurable.
-    - Warn if a title is similar to a song on the history.
-
-- ##### Auto Help
-
-    - Will occasionally display helpful information.
-        - Link to RCS
-        - Link to Rules / FAQs
-        - Link to Commands
-        - Link to UI Help
-        - etc.
-    - New users will automatically have the `HelpImNew` text @ them.
-    - Can be enabled / disabled.
-    
-- ##### 8D Audio Ban
-    - Auto skip songs where the title implies 8D audio.
-
-## Planned
+## Planned For  v1.3
 
 - ##### Stream Long Competitions
     - Will have prize pool of around 50 points.
-        - May be based on highest liked song, or highest grabbed song on stream.
-         - Possibility of having multiple winners?
+        - May be based on most liked song, most grabbed song, total grabs, or total likes on stream.
+        - May have multiple winners divide the prize pool
     - Competition wins will be tracked on ones stats, and have a leaderboard.
+    - Must go for a minimum time for prizes to be awarded.
     
+- ##### Stats Update
+    - Staff will be able to query anyones stats.
+    - Individual stat commands will show ones ranking on leaderboards.
+    - Number of songs played will now have a leaderboard (Has been silently tracked since v1.1)
+    - Leaderboard size will be increased from 3 to 5.
+    
+- ##### Auto Roulette
+    - Automatically runs roulettes every 20 minutes.
+    - Automatically runs lotteries on the hour.
+    - Will automatically start running when the waitlist has 20 or more people
+        - Will automatically disable when the waitlist has less than 15 people
+    - Will be toggleable
+        - Roulettes / lotteries will not be able to be manually started while active.
+    
+    
+- ##### Stream Convenience
+    - Single command to start stream activities.
+        - Will disable dj cycle
+        - Will start stream competition
+        - Will update `.NextStream` text.
+        - Will soft reset song cooldowns
+    - Single command to end stream activities.
+        - Will enable dj cycle
+        - Will end stream competition
+        - Will update `.NextStream` text.
+
+## Planned
+
 - ##### Ability to Spend Points
     - Possible Rewards
         - Skip to #10 in waitlist
@@ -79,16 +74,7 @@ Have ideas not listed here? Let a staff member know, and they may be added.
     - Check if song is available in all places.
     - Should prevent people from getting unnecessarily skipped.
     - This would be added with the __Skip Unavailable Songs__ feature.
-    
-- ##### Stats Update
-    - Staff will be able to query anyones stats.
-    - Individual stat commands will show ones ranking on leaderboards.
-  
-- ##### Auto Roulette
-    - Automatically runs roulettes every 20 minutes.
-    - Automatically runs lotteries on the hour.
-    - Will be toggleable
-        - Roulettes / lotteries will not be able to be manually started while active. 
+   
     
 ## Plausible
 
