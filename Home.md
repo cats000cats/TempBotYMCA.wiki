@@ -22,6 +22,7 @@ Welcome to the documentation home for The YMCA, the PlugDJ community run by MrTL
 * No racism / sexism / etc. Use some common sense please.
 * Keep politics / religion talk to a minimum.
 * Do not ping MrTLexify, it will result in a mute!
+* Do not encourage others to break the rules. It can result in a punishment equivalent to the rule you encouraged others to break.
 
 Tag a moderator in the PlugDJ for clarification questions about any of these rules.
 
