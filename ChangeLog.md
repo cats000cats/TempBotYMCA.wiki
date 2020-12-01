@@ -2,6 +2,49 @@
 
 Note that the history only includes major and minor versions.
 Patch versions will not be displayed.
+
+## 1.3
+
+### New Features
+
+- Whitelist has been added. Songs must be on the whitelist in order to be played on stream.
+    - Users can request a song to be added with `.WhitelistRequest`.
+        - Can give a URL or ID to identify a song, can also give message.
+        - Staff must approve the request to be added to a web page.
+        - Wont work if song has previously been rejected or approved.
+    - RDJs+ can approve a song for the whitelist with `.WhitelistApprove`
+    - RDJs+ can reject a song from the whitelist with `.WhitelistReject`
+    - Can get link to whitelist with `.WhatsWhitelist`.
+    - Can get link to reject list with `.WhatsWhitelistRejected`
+    - Can get link to page to explaining the whitelist process with `.WhitelistHelp`.
+- Bouncers+ can do the `.StartStream` command.
+    - Enables skipping songs if not on the whitelist.
+        - Waitlist will be locked and cleared for 60 seconds when this happens.
+    - Turns waitlist cycle off
+    - Sets stream title as `Lex is LIVE at https://www.twitch.tv/mrtlexify` 
+- Bouncers+ can do the `.EndStream` command.
+    - Disables skipping songs if not on the whitelist
+    - Turns waitlist cycle on
+    - Sets stream title as `It is unknown when Lex will next go live.`
+- `.SoftSkip` can be used to skip the current DJ and then move them to a specified spot.
+    - Defaults to position 5
+
+##### Global Commands Added
+
+`WhitelistRequest` `WhatsWhiteListed` `WhatsWhitelistRejected` `WhitelistHelp`
+
+##### Staff Commands Added
+
+`WhitelistReview` `WhitelistReject`  `WhitelistApprove`  `SoftSkip` `StartStream` `EndStream`
+
+### Changes
+
+- `SongInfo` now displays the ID even if it is the first time a song played.
+
+##### Commands Changed
+
+`.SongInfo`
+
  
 ## 1.2
 

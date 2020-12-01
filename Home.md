@@ -26,6 +26,12 @@ Welcome to the documentation home for The YMCA, the PlugDJ community run by MrTL
 
 Tag a moderator in the PlugDJ for clarification questions about any of these rules.
 
+## Stream Mode
+
+When MrTLexify is live, the room will go into stream mode.
+During this time only songs on the whitelist will be allowed to play.
+The whitelist is a list of non DMCA music. It can be found [here](Whitelist)
+
 ## FAQ
 
 ### What is RCS?
