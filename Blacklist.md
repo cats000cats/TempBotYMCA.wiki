@@ -1,5 +1,5 @@
 # Blacklist
-Last Updated: Thu, 03 Dec 2020 02:35:08 GMT
+Last Updated: Thu, 03 Dec 2020 05:32:15 GMT
 
 |Author                                                 |Song Name                                                                                     |Blacklister|Reason        |
 |-------------------------------------------------------|----------------------------------------------------------------------------------------------|-----------|--------------|
@@ -16,7 +16,7 @@ Last Updated: Thu, 03 Dec 2020 02:35:08 GMT
 |AnythingTypeBeats                                      |Horny Nigga Detected Type Beat                                                                |stxphbot   |Unknown Reason|
 |arnd & arnd #2                                         |soulja boy keeps falling off the edge on rainbow road                                         |stxphbot   |Unknown Reason|
 |Ascended High Lord                                     |Yo my slime Undercover Fed on snapchat                                                        |stxphbot   |Unknown Reason|
-|Asher Postman Music                                    |Walmart Yodeling Kid [Trap Remix] | by Asher Postman                                          |stxphbot   |Unknown Reason|
+|Asher Postman Music                                    |Walmart Yodeling Kid [Trap Remix]   by Asher Postman                                          |stxphbot   |Unknown Reason|
 |Astrocide                                              |Venomous Glare                                                                                |stxphbot   |Unknown Reason|
 |AtticStein                                             |THE CAMPFIRE SONG SONG REMIX [PROD. BY ATTIC STEIN]                                           |stxphbot   |Unknown Reason|
 |Bad Bunny                                              |Epic flute drop best version                                                                  |stxphbot   |Unknown Reason|
@@ -61,6 +61,7 @@ Last Updated: Thu, 03 Dec 2020 02:35:08 GMT
 |Enigma                                                 |Sadeness (8D Bass Boosted)                                                                    |stxphbot   |Unknown Reason|
 |Etienne                                                |XXXTENTACION - Riot Extended (+3m)                                                            |stxphbot   |Unknown Reason|
 |Euan Nuttall                                           |MC MENTAL at his best (FULL LYRICS)                                                           |stxphbot   |Unknown Reason|
+|𝙁𝘼𝘿𝙀 𝙁𝙍                                          |Armed and Homosexual GAY FREESTYLE (RIP JUICE)                                                |stxphbot   |Unknown Reason|
 |Faux                                                   |Gods Plan (gay version)                                                                       |stxphbot   |Unknown Reason|
 |Fellow Traveler                                        |Levitate                                                                                      |stxphbot   |Unknown Reason|
 |FIVE NIGHTS AT FREDDY'S SONG                           |FREE DOWNLOAD                                                                                 |stxphbot   |Unknown Reason|
@@ -171,4 +172,3 @@ Last Updated: Thu, 03 Dec 2020 02:35:08 GMT
 |Zoe Brindley                                           |You Reposted In The Wrong Swamp                                                               |stxphbot   |Unknown Reason|
 |zoltarkill                                             |Sex Offender Shuffle                                                                          |stxphbot   |Unknown Reason|
 |리턴 테니스 Return Tennis                                   |BTS Nazi cosplay? classroom idea  by Seotaiji(lyrics)                                         |stxphbot   |Unknown Reason|
-|𝙁𝘼𝘿𝙀 𝙁𝙍                                          |Armed and Homosexual GAY FREESTYLE (RIP JUICE)                                                |stxphbot   |Unknown Reason|

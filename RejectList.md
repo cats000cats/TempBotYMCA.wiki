@@ -1,5 +1,5 @@
 # RejectList
-Last Updated: Thu, 03 Dec 2020 02:35:08 GMT
+Last Updated: Thu, 03 Dec 2020 05:32:20 GMT
 
-|Author|Song Name|Rejecter|Reason|
-|------|---------|--------|------|
+|Song Name|Rejecter|Reason|
+|---------|--------|------|

@@ -21,6 +21,8 @@ For example the command `.RCS [<users...>]` can take multiple usernames the bot 
 
 Arguments with default values are shown as `[<defaultArgument=defaultValue>]`
 
+Arguments that can take multiple variations of a value are show as `<possibility1>|<possibility2>`
+
 ## Quick Navigation
  
 [AfkKickTime](#afkkicktime)     
