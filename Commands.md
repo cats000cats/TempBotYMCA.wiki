@@ -28,6 +28,7 @@ Arguments with default values are shown as `[<defaultArgument=defaultValue>]`
 [Currency](#currency)   
 [Delay](#delay)   
 [Discord](#discord)   
+[Emotes](#emotes)   
 [FAQ](#faq)   
 [Gang](#gang)   
 [HelpImNew](#helpimnew)   
@@ -52,6 +53,10 @@ Arguments with default values are shown as `[<defaultArgument=defaultValue>]`
 [Version](#version)  
 [WaitListPosition](#waitlistposition)   
 [WhatsBlackListed](#whatsblacklisted)   
+[WhatsWhiteListed](#whatswhitelisted)   
+[WhatsWhitelistRejected](#whatswhitelistrejected)   
+[WhitelistHelp](#whitelisthelp)   
+[WhitelistRequest](#whitelistrequest)   
 [YouTube](#youtube)   
 
 ## Global Commands
@@ -130,6 +135,21 @@ Displays the link of the discord server that a majority of members in _The YCMA_
 `.Discord` - Displays the link of the discord server and tags the calling user.
 
 `.Discord @user1 @user2` - Displays the link of the discord server and tags _user1_ and _user2_ instead of the caller.
+
+
+### Emotes
+
+_Aliases: [Emotes]_
+
+Usage: `.Emotes [<taggedUsers...>]`
+
+Displays a link to all RCS emotes, as well as a link to all the custom room emotes.
+
+##### Examples
+
+`.Emotes` - Displays links to all emotes and tags the calling user.
+
+`.Emotes @user1 @user2` - Displays links to all emotes and tags _user1_ and _user2_ instead of the caller.
 
 
 ### FAQ
@@ -513,6 +533,74 @@ Displays a link to a list songs that are currently blacklisted. Note the list ma
 `.WhatsBlackListed` - Displays the blacklist link and tags the calling user.
 
 `.WhatsBlackListed @user1 @user2` - Displays the blacklist link and tags _user1_ and _user2_ instead of the caller.
+
+
+### WhatsWhiteListed
+
+_Aliases: [WhatsWhiteListed, WWL]_
+
+Usage: `.WhatsWhiteListed [<taggedUsers...>]`
+
+Displays a link to a list songs that are currently whitelisted. Note the list may not be 100% up to date.
+
+##### Examples
+
+`.WhatsWhiteListed` - Displays the whitelist and tags the calling user.
+
+`.WhatsWhiteListed @user1 @user2` - Displays the whitelist and tags _user1_ and _user2_ instead of the caller.
+
+
+### WhatsWhitelistRejected
+
+_Aliases: [WhatsWhitelistRejected, WWLR, WWR, WhatsRejected, WR]_
+
+Usage: `.WhatsWhitelistRejected [<taggedUsers...>]`
+
+Displays a link to a list songs that are currently reject from the whitelist. Note the list may not be 100% up to date.
+
+##### Examples
+
+`.WhatsWhitelistRejected` - Displays the reject list and tags the calling user.
+
+`.WhatsWhitelistRejected @user1 @user2` - Displays the reject list and tags _user1_ and _user2_ instead of the caller.
+
+
+### WhitelistHelp
+
+_Aliases: [WhitelistHelp]_
+
+Usage: `.WhitelistHelp [<taggedUsers...>]`
+
+Displays a link that displays information on the process for whitelisting a song to play on stream.
+
+##### Examples
+
+`.WhitelistHelp` - Links to information on the whitelist process and tags the calling user.
+
+`.WhitelistHelp @user1 @user2` - Links to information on the whitelist process and tags _user1_ and _user2_ instead of the caller.
+
+
+### WhitelistRequest
+
+_Aliases: [WhitelistRequest, Request]_
+
+Usage: `.WhitelistRequest <SongID>|<URL> [<AdditionalInfo>]`
+
+Requests a song for a moderator to add to the whitelist. 
+The `SongID` can be found for the current song by doing `.SongInfo`.
+Alternatively, a URL that references a youtube or soundcloud song can be used.
+The URLs with the format `youtu.be`, `youtube.com`, and `soundcloud.com` are accepted, others are not at this time.
+The `AdditionalInfo` argument can be used to give added context to the reviewer about why you believe this song can be played on stream. 
+ 
+##### Examples
+
+`.WhitelistRequest 123456789` - Requests the song with the ID of `123456789` to be reviewed by a moderator. No additional info is given.
+
+`.WhitelistRequest https://soundcloud.com/pierre_j/stevie-wonder-sir-duke-pierre-js-retouch` - Schedules a soundcloud song to be reviewed by a mod. No additional info is given.
+
+`.WhitelistRequest https://www.youtube.com/watch?v=dQw4w9WgXcQ` - Schedules a youtube song to be reviewed by a mod. No additional info is given.
+
+`.WhitelistRequest http://youtu.be/dQw4w9WgXcQ Author stated here <URL> that this was OK to play on stream` - Schedules a youtube song to be reviewed by a mod, with additional information.
 
 
 ### YouTube

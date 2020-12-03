@@ -2,7 +2,7 @@
 
 Have ideas not listed here? Let a staff member know, and they may be added.
 
-## Planned For  v1.3
+## Planned For  v1.4
 
 - ##### Stream Long Competitions
     - Will have prize pool of around 50 points.
@@ -10,6 +10,7 @@ Have ideas not listed here? Let a staff member know, and they may be added.
         - May have multiple winners divide the prize pool
     - Competition wins will be tracked on ones stats, and have a leaderboard.
     - Must go for a minimum time for prizes to be awarded.
+    - Will be started and ended with `.StartStream` and `.EndStream` commands.
     
 - ##### Stats Update
     - Staff will be able to query anyones stats.
@@ -24,18 +25,7 @@ Have ideas not listed here? Let a staff member know, and they may be added.
         - Will automatically disable when the waitlist has less than 15 people
     - Will be toggleable
         - Roulettes / lotteries will not be able to be manually started while active.
-    
-    
-- ##### Stream Convenience
-    - Single command to start stream activities.
-        - Will disable dj cycle
-        - Will start stream competition
-        - Will update `.NextStream` text.
-        - Will soft reset song cooldowns
-    - Single command to end stream activities.
-        - Will enable dj cycle
-        - Will end stream competition
-        - Will update `.NextStream` text.
+
 
 ## Planned
 

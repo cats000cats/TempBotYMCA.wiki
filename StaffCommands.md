@@ -27,6 +27,7 @@ Arguments that can take multiple variations of a value are show as `<possibility
 
 [Blacklist](#blacklist)  
 [CancelLuckGame](#cancelluckgame)  
+[EndStream](#endstream)   
 [Lottery](#lottery)  
 [Roulette](#roulette)  
 [SetAfkKick](#setafkkick)   
@@ -38,6 +39,11 @@ Arguments that can take multiple variations of a value are show as `<possibility
 [SetSongCooldowns](#setsongcooldowns)  
 [SetSongCooldownTime](#setsongcooldowntime)  
 [Skip](#skip)   
+[SoftSkip](#softskip)  
+[WhitelistApprove](#whitelistapprove)      
+[WhitelistReject](#whitelistreview)   
+[WhitelistReview](#whitelistreview)   
+[Unblacklist](#unblacklist)   
 
 ## Commands
 
@@ -73,6 +79,24 @@ A message will be displayed if no roulette or lottery is active.
 ##### Examples
 
 `.CancelLuckGame` - Cancels a lottery or roulette.
+
+
+### EndStream
+
+_Aliases: [EndStream]_
+
+_Rank: Bouncer_
+
+Usage: `.EndStream`
+
+Turns off stream mode for the bot.
+DJ cycle is enabled. 
+The next stream text is changed to 'It is unknown when Lex will next go live...'. 
+The whitelist is deactivated, and all songs not on the blacklist will be able to be played.
+
+##### Examples
+
+`.EndStream` - Disables streamer mode.
 
 
 ### Lottery
@@ -308,4 +332,109 @@ This command has a 10 second cooldown to help prevent double skips.
 
 `.Skip` - Skips the current song.
 
-  
+
+### SoftSkip
+
+_Aliases: [SoftSkip]_
+
+_Rank: Bouncer_
+
+Usage: `.SoftSkip [<Position=5>]`
+
+Skips the current DJ, and then moves the user to the provided position.
+If the waitlist is shorter than the wanted position, the user won't be moved.
+
+##### Examples
+
+`.SoftSkip` - Skips the DJ, and then moves them to position 5.   
+`.SoftSkip 10` - Skips the DJ, and then moves them to position 10.
+
+
+### StartStream
+
+_Aliases: [StartStream]_
+
+_Rank: Bouncer_
+
+Usage: `.StartStream`
+
+Turns on stream mode for the bot.
+When this command is run, the waitlist is cleared and locked for one minute, and then unlocked.
+DJ cycle is disabled. 
+The next stream text is changed to 'Lex is live at https://www.twitch.tv/mrtlexify'. 
+Song cooldowns are set to only apply after the time this command was called.
+The whitelist is activated, and songs not on the whitelist will cause the player to be banned for an hour from the booth.
+
+##### Examples
+
+`.StartStream` - Enables streamer mode.
+
+
+### WhitelistApprove
+
+_Aliases: [WhitelistApprove, Approve]_
+
+_Rank: RDJ_
+
+Usage: `.WhitelistApprove <SongID> [<Message=No message>]`
+
+Adds a song to the whitelist with a given ID. If a song with the SongID doesn't exist, a message will state as such.
+The `Message` argument provides additional context on why the song was approved. It is displayed on the whitelist page.
+The approved song is removed from the request queue.
+The users who requested the song and are online will be pinged with the decision to approve their song.
+
+##### Examples
+
+`.WhitelistApprove 123456789` - Approves the song with the ID _123456789_.   
+`.WhitelistApprove 123456789 Author tweeted its fine to play on twitch here: <URL>.` - Approves the song with the ID _123456789_, and gives the reason.
+
+
+### WhitelistReject
+
+_Aliases: [WhitelistReject, Reject]_
+
+_Rank: RDJ_
+
+Usage: `.WhitelistReject <SongID> [<Reason=Unknown Reason>]`
+
+Adds a song to the reject list with a given ID. If a song with the SongID doesn't exist, a message will state as such.
+The `Reason` argument should describe why the song was rejected, and is displayed on the reject list page.
+The rejected song is removed from the request queue.
+The users who requested the song and are online will be pinged with the decision to reject their song.
+
+
+##### Examples
+
+`.WhitelistReject 123456789` - Rejects the song with the ID _123456789_.
+`.WhitelistReject 123456789 Author said no playing this on stream.` - Rejects the song with the ID _123456789_, and gives the reason.
+
+
+### WhitelistReview
+
+_Aliases: [WhitelistReview, Review]_
+
+_Rank: RDJ_
+
+Usage: `.WhitelistReview`
+
+Pops a request from the request queue, and shifts it to the back of the queue. The SongID, URL, and Additional Information
+the requester provided are displayed. If there are no songs to review, it is stated as such.
+
+##### Examples
+
+`.WhitelistReview` - Reviews the next user song request.
+
+ 
+### Unblacklist
+
+_Aliases: [Unblacklist]_
+
+_Rank: Bouncer_
+
+Usage: `.Unblacklist <SongID>`
+
+Removes a song from the blacklist. A message will be displayed if the wanted song is not blacklisted. 
+
+##### Examples
+
+`.Unblacklist 123456789` - Removes a song from the blacklist that has the ID of 123456789.

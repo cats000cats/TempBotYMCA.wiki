@@ -26,6 +26,37 @@ Welcome to the documentation home for The YMCA, the PlugDJ community run by MrTL
 
 Tag a moderator in the PlugDJ for clarification questions about any of these rules.
 
+## Stream Mode
+
+When MrTLexify is live, the room will go into streamer mode.
+During this time only songs on the whitelist are allowed to play. 
+The whitelist is a list of non DMCA music that can be found [here](Whitelist).
+__If an individuals attempts to play a song that is not on the whitelist during stream, they will be booth banned for 1 hour.__
+
+### Adding Songs to the Whitelist
+
+There is a process any one can use to add new songs to the whitelist.
+
+1. Find the ID of a song you wish to have added to the whitelist (`.SongInfo` will display the ID of the current song),
+or get the Youtube or Soundcloud URL. Make sure to the best of your knowledge that the requested song is allowed to play on streams.
+
+2. Type `.Request <SondID>|<URL> [<Additional Info>]` into the chat, where _SongID_ would be the ID from `.SongInfo`, 
+_URL_ would be the URL to a Youtube or Soundcloud song, and _Additional Info_ is an optional part that allows you to give
+more context about why you believe the song should be whitelisted. Note that command only needs the _SongID_ OR the _URL_, not both.
+ You can find examples for this command [here](Commands#whitelistrequest).
+In the case the song is already whitelisted or has been previously rejected, you will be notified right away.
+<br><br>
+__It is highly recommended you specify something in the additional info section.__ This will allow a moderator to more quickly determine if the song
+should be added to the whitelist or not. If a moderator believes it may take a while to determine if your song will be added to the whitelist, they may
+decide to look at other requests before yours!
+
+3. Wait until a moderator approves or denies your song request. As long as you are online, the bot will ping you when a
+mod makes their decision. In the case the moderators are behind on reviewing songs, one can use the [Delay](Commands#delay)
+command to move themselves back a few spots in the wait list to give themselves more time. Note that this can only be done
+every 30 minutes. If one can't delay because the command is on cooldown, it is recommended to have a backup song that is 
+already on the whitelist. __Remember that if you reach the DJ spot without your song being whitelisted, you will be banned from
+the waitlist for one hour__.
+
 ## FAQ
 
 ### What is RCS?
