@@ -1,5 +1,5 @@
 # Blacklist
-Last Updated: Thu, 03 Dec 2020 05:32:15 GMT
+Last Updated: Sat, 05 Dec 2020 02:43:49 GMT
 
 |Author                                                 |Song Name                                                                                     |Blacklister|Reason        |
 |-------------------------------------------------------|----------------------------------------------------------------------------------------------|-----------|--------------|
@@ -64,6 +64,7 @@ Last Updated: Thu, 03 Dec 2020 05:32:15 GMT
 |𝙁𝘼𝘿𝙀 𝙁𝙍                                          |Armed and Homosexual GAY FREESTYLE (RIP JUICE)                                                |stxphbot   |Unknown Reason|
 |Faux                                                   |Gods Plan (gay version)                                                                       |stxphbot   |Unknown Reason|
 |Fellow Traveler                                        |Levitate                                                                                      |stxphbot   |Unknown Reason|
+|Fellow Traveler                                        |No Accidents                                                                                  |cats00cats |Unknown reason|
 |FIVE NIGHTS AT FREDDY'S SONG                           |FREE DOWNLOAD                                                                                 |stxphbot   |Unknown Reason|
 |glavin                                                 |Can't Hold Us [Southend Revolution Remix](Feat. Ray Dalton)                                   |stxphbot   |Unknown Reason|
 |GOODBYE, BLACK OPS                                     |LIL WAYNE PARODY                                                                              |stxphbot   |Unknown Reason|
