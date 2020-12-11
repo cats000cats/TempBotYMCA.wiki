@@ -14,6 +14,7 @@ Patch versions will not be displayed.
         - Wont work if song has previously been rejected or approved.
     - RDJs+ can approve a song for the whitelist with `.WhitelistApprove`
     - RDJs+ can reject a song from the whitelist with `.WhitelistReject`
+    - RDJs+ can drop a song from the review process with `.WhitelistDrop`
     - RDJs+ can review a request song with `.WhitelistReview`
     - Can get link to whitelist with `.WhatsWhitelisted`.
     - Can get link to reject list with `.WhatsWhitelistRejected`

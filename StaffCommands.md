@@ -41,6 +41,7 @@ Arguments that can take multiple variations of a value are show as `<possibility
 [Skip](#skip)   
 [SoftSkip](#softskip)  
 [WhitelistApprove](#whitelistapprove)      
+[WhitelistDrop](#whitelistdrop)      
 [WhitelistReject](#whitelistreview)   
 [WhitelistReview](#whitelistreview)   
 [Unblacklist](#unblacklist)   
@@ -387,6 +388,25 @@ The users who requested the song and are online will be pinged with the decision
 
 `.WhitelistApprove 123456789` - Approves the song with the ID _123456789_.   
 `.WhitelistApprove 123456789 Author tweeted its fine to play on twitch here: <URL>.` - Approves the song with the ID _123456789_, and gives the reason.
+
+
+### WhitelistDrop
+
+_Aliases: [WhitelistDrop, Drop]_
+
+_Rank: RDJ_
+
+Usage: `.WhitelistDrop <SongID>`
+
+Drops a song from the review process. 
+This should be used when one does not want to reject the song because they are not sure if it is non DMCA or not, but does
+not want it taking up review queue space.
+Unlike `WhitelistReject`, users can still submit requests for the same song in the future.
+The users who requested the song and are online will be pinged with the decision to drop their request.
+
+##### Examples
+
+`.WhitelistDrop 123456789` - Removes the song with the ID _123456789_ from the review process.   
 
 
 ### WhitelistReject
