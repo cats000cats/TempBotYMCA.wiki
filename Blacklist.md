@@ -1,5 +1,5 @@
 # Blacklist
-Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
+Last Updated: Wed, 16 Dec 2020 23:13:49 GMT
 
 |Author                                                 |Song Name                                                                                     |Blacklister |Reason                  |
 |-------------------------------------------------------|----------------------------------------------------------------------------------------------|------------|------------------------|
@@ -35,6 +35,7 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |Channel About                                          |Polish cow (English Lyrics Full Version)                                                      |stxphbot    |Unknown Reason          |
 |Chico                                                  |A Letter To James Charles                                                                     |stxphbot    |Unknown Reason          |
 |CL Soundtrack2                                         |At Doom's Gate                                                                                |stxphbot    |Unknown Reason          |
+|Coltahhh                                               |Coltahhh - Mod Abuse                                                                          |cats00cats  |Removed from Soundcloud |
 |Coltahhh                                               |Coltahhh - Mod Abuse (1)                                                                      |stxphbot    |Unknown Reason          |
 |Coltahhh                                               |Polish Colt                                                                                   |stxphbot    |Unknown Reason          |
 |Coltahhh                                               |Funny moment                                                                                  |stxphbot    |Unknown Reason          |
@@ -58,6 +59,7 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |Drake                                                  |Toosie Slide                                                                                  |stxphbot    |Unknown Reason          |
 |dunc_punc                                              |Salami Lid (Remix)                                                                            |stxphbot    |Unknown Reason          |
 |dylangotbeatz                                          |Juggernog Jingle Trap Remix (prod. dylangotbeatz)                                             |stxphbot    |Unknown Reason          |
+|EDP445                                                 |EDP445 Audio Shout-Out   Stephen                                                              |Coltahhh    |Unknown reason          |
 |Empire State of Mind                                   |JayZ feat. Alicia Keys (Cover)                                                                |stxphbot    |Unknown Reason          |
 |Emuruh                                                 |Tombstone Jingle [Dank Version]                                                               |stxphbot    |Unknown Reason          |
 |Enigma                                                 |Sadeness (8D Bass Boosted)                                                                    |stxphbot    |Unknown Reason          |
@@ -77,6 +79,7 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |Hayden R.                                              |Josh A. - No Chill ft. MrTLexify                                                              |stxphbot    |Unknown Reason          |
 |HD Playground                                          |Juggernog  Jingle                                                                             |stxphbot    |Unknown Reason          |
 |Hendra Hermadin                                        |Minions Song - YMCA - Despicable me 2                                                         |stxphbot    |Unknown Reason          |
+|henshinemergence                                       |rhythm thief but cursed                                                                       |Coltahhh    |Unknown reason          |
 |Humorous                                               |Title Theme (YMCA Mix) - Super Mario Sunshine                                                 |stxphbot    |Unknown Reason          |
 |i don't make real music                                |Big Time Rush Theme Song Nightcore lol                                                        |stxphbot    |Unknown Reason          |
 |ImaSurivior115                                         |ALL DANK EDITION PERK JINGLES (All Perk Jingle Remixes)                                       |stxphbot    |Unknown Reason          |
@@ -96,6 +99,7 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |KSI                                                    |Lamborghini (Explicit) ft. P Money                                                            |stxphbot    |Unknown Reason          |
 |KSI                                                    |Down Like That (feat. Rick Ross, Lil Baby & S-X)                                              |stxphbot    |Unknown Reason          |
 |Kyle Rittenhouse                                       |Big Iron On His Hip - Kyle Rittenhouse                                                        |stxphbot    |Unknown Reason          |
+|Lauren McGuire😜                                       |Mc Burberry Ya Mum                                                                            |cats00cats  |Poor audio quality      |
 |letsfhatties                                           |ay yo the pizza here                                                                          |stxphbot    |Unknown Reason          |
 |Lil Barnacle                                           |Moshpit(Ft. P.O.P and Wasabi)                                                                 |stxphbot    |Unknown Reason          |
 |Lil Broomstick                                         |Dicko Mode                                                                                    |stxphbot    |Unknown Reason          |
@@ -114,6 +118,7 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |Mick Gordon                                            |Bfg Division                                                                                  |stxphbot    |Unknown Reason          |
 |Minecraft                                              |"All I Want For Christmas Is a Creeper" Minecraft Parody                                      |stxphbot    |Unknown Reason          |
 |MisiekSpa “MisiekSpa”                                  |tylko jedno w głowie mam(dancing polish cow at 4 am)                                          |stxphbot    |Unknown Reason          |
+|mixes and mashups #36                                  |Disturbed vs Korn, Phil collins, Rammstein, Homer Simpsons - Annoyed Grunt (by Neil Cicierega)|Icon_115    |Unknown reason          |
 |Monkyz R.E                                             |Water cup                                                                                     |stxphbot    |Unknown Reason          |
 |Mons sound effects                                     |Cat Meowing Sound Effects                                                                     |stxphbot    |Unknown Reason          |
 |Mr. Fungii                                             |(Meme) Eggman Pisses on the Moon but Its Vocoded to Megalovania                               |stxphbot    |Unknown Reason          |
@@ -128,9 +133,11 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |PINK GUY                                               |GAYS 4 DONALD TRUMP                                                                           |stxphbot    |Unknown Reason          |
 |Pistol                                                 |WORLD GOVERNMENT "2021"                                                                       |stxphbot    |Unknown Reason          |
 |PrivateMito                                            |Bo2: Tombstone Jingle Trap Remix                                                              |stxphbot    |Unknown Reason          |
+|Quad Chin                                              |Who's Who Perk Jingle                                                                         |𝕵𝖆𝖎𝖗 777|Unknown reason          |
 |Radiohead                                              |Paranoid Android                                                                              |stxphbot    |Unknown Reason          |
 |Retro Stars                                            |YMCA (Originally Performed By The Village People) [Full Vocal Version]                        |stxphbot    |Unknown Reason          |
 |Rick Astley                                            |Never Gonna Give You Up                                                                       |stxphbot    |Unknown Reason          |
+|Ripped & Torn From Doom 4                              |Mick Gordon - Rip And Tear                                                                    |Icon_115    |DOom                    |
 |Robin Naafs                                            |Does Samuel L Jackson Like Anime? (Remix by Party In Backyard)                                |stxphbot    |Unknown Reason          |
 |RoBKTA                                                 |Earth, Windermere And Fire (Macross Delta X Earth Wind And Fire Micro Mashup) [JUST FOR FUN]  |stxphbot    |Unknown Reason          |
 |Roman Reigns Theme WITH LYRICS                         |Full Version                                                                                  |stxphbot    |Unknown Reason          |
@@ -138,6 +145,7 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |RufousMedal2                                           |Beep Bot Boop                                                                                 |stxphbot    |Unknown Reason          |
 |s,                                                     |216.mp3                                                                                       |stxphbot    |Unknown Reason          |
 |Saber893                                               |Saber Santa sings Jingle Bells!                                                               |stxphxn     |anime is gay            |
+|Scary Story                                            |Will Smith                                                                                    |Coltahhh    |Unknown reason          |
 |Seth Rollins Theme With Lyrics                         |FULL VERSION                                                                                  |stxphbot    |Unknown Reason          |
 |Shaelyn                                                |Uhm... What just happened...?                                                                 |stxphbot    |Unknown Reason          |
 |smrtdeath                                              |don't leave me alone w/ lil lotus (prod. taxpurposes)                                         |stxphbot    |Unknown Reason          |
@@ -145,6 +153,7 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |speakaman                                              |lil wayne's 6ft 7ft(SpeakaMan's 8ft 9 remix) ft. Dunham                                       |stxphbot    |Unknown Reason          |
 |Stoopid fish                                           |Tombstone Jingle...DANK EDITION (ft. MrTLexify) (1).mp3                                       |stxphbot    |Unknown Reason          |
 |STXPH                                                  |PARABELLUM                                                                                    |cats00cats  |Unavailiable            |
+|Supertramp - Topic                                     |The Logical Song                                                                              |Coltahhh    |Unknown reason          |
 |Surface                                                |Areo Chord [I do not associate with n*ggers! Remix]                                           |stxphbot    |Unknown Reason          |
 |the dude, man.                                         |You Want A Sprite Cranberry                                                                   |stxphbot    |Unknown Reason          |
 |The Ink Spots                                          |I Don't Want To Set The World On Fire                                                         |stxphbot    |Unknown Reason          |
@@ -171,6 +180,7 @@ Last Updated: Tue, 08 Dec 2020 22:13:03 GMT
 |XXXTENTACION                                           |HOPE LYRICS (Extended Version)                                                                |stxphbot    |Unknown Reason          |
 |XXXTENTACION                                           |I spoke to the devil in miami, he said everything would be fine (Lyrics)                      |stxphbot    |Unknown Reason          |
 |Ya Boi Jonathan                                        |Dislike if gay                                                                                |stxphbot    |Unknown Reason          |
+|Yates                                                  |stxph is a hotdog                                                                             |𝗬𝗮𝘁𝗲𝘀  |Unknown reason          |
 |YG feat G Eazy &amp; Macklemore                        |FDT (Fuck Donald Trump) Part 2 - [Official Video!]                                            |stxphbot    |Unknown Reason          |
 |Ylvis                                                  |The Fox [Official music video HD]                                                             |stxphbot    |Unknown Reason          |
 |young cripin                                           |Sketchers                                                                                     |stxphbot    |Unknown Reason          |
