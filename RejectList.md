@@ -1,10 +1,11 @@
 # RejectList
-Last Updated: Wed, 16 Dec 2020 23:19:02 GMT
+Last Updated: Thu, 17 Dec 2020 21:15:44 GMT
 
 |Song Name                                          |Rejecter  |Reason                  |
 |---------------------------------------------------|----------|------------------------|
 |"Coltahhh - plastic love and affection"            |cats00cats|Unsure about DMCA status|
 |Doo Do Dooo                                        |cats00cats|Yung Gravy is DMCA      |
+|Harold Chugs Mayonnaise For 10 Hours               |cats00cats|Troll request           |
 |I Know                                             |cats00cats|Yung Gravy is DMCA      |
 |It's a Party!                                      |cats00cats|Yung Gravy is DMCA      |
 |Magic                                              |cats00cats|Yung Gravy is DMCA      |
