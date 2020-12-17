@@ -373,7 +373,7 @@ The whitelist is activated, and songs not on the whitelist will cause the player
 
 ### WhitelistApprove
 
-_Aliases: [WhitelistApprove, Approve]_
+_Aliases: [WhitelistApprove, Approve, WhitelistAdd, Add]_
 
 _Rank: RDJ_
 

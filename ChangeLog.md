@@ -26,10 +26,13 @@ Patch versions will not be displayed.
     - Turns waitlist cycle off
     - Sets stream title as `Lex is LIVE at https://www.twitch.tv/mrtlexify` 
     - Sets bot to ignore cooldown times for songs played before the command was called.
+    - Changes the rooms welcome message to notify users of the whitelist being active.
+    - `StreamerMode` can be used to query whether streamer mode is currently active or not.
 - Bouncers+ can do the `.EndStream` command.
     - Disables skipping songs if not on the whitelist
     - Turns waitlist cycle on
     - Sets stream title as `It is unknown when Lex will next go live.`
+    - Sets the rooms welcome message back to normal.
 - `.SoftSkip` can be used to skip the current DJ and then move them to a specified spot.
     - Defaults to position 5
 - `.Unblacklist` can be used to unblacklist a song.

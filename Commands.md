@@ -494,6 +494,21 @@ Note that the first person to play a song only started being tracked in v1.2
 `.SongInfo @user1 @user2` - Displays information about the song currently playing and tags _user1_ and _user2_ instead of the caller.
 
 
+### StreamerMode
+
+__Aliases__: [_StreamerMode, SM_]
+
+__Usage__: `.StreamerMode [<taggedUsers...>]`
+
+Displays whether streamer mode is active. If streamer mode is active all songs not on the whitelist will be skipped.
+
+##### Examples
+
+`.StreamerMode` - Displays whether streamer mode is active.
+
+`.StreamerMode @user1 @user2` - Displays whether streamer mode is active and tags _user1_ and _user2_ instead of the caller.
+
+
 ### WaitListPosition
 
 __Aliases__: [_WaitListPosition, WLP, QueuePosition, QP_]
