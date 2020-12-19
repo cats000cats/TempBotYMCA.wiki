@@ -32,6 +32,8 @@ When MrTLexify is live, the room will go into streamer mode.
 During this time only songs on the whitelist are allowed to play. 
 The whitelist is a list of non DMCA music that can be found [here](Whitelist).
 __If an individuals attempts to play a song that is not on the whitelist during stream, they will be booth banned for 1 hour.__
+Note that one __MUST__ use the exact song on the whitelist. 
+Even if a youtube song has been whitelisted, that does __NOT__ mean the same song on soundcloud has been whitelisted.
 
 ### Adding Songs to the Whitelist
 
