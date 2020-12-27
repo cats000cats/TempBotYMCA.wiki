@@ -25,6 +25,7 @@ Arguments that can take multiple variations of a value are show as `<possibility
 
 ## Quick Navigation
  
+[8ball](#8ball)     
 [AfkKickTime](#afkkicktime)     
 [Commands](#commands)   
 [Currency](#currency)   
@@ -34,18 +35,25 @@ Arguments that can take multiple variations of a value are show as `<possibility
 [FAQ](#faq)   
 [Gang](#gang)   
 [HelpImNew](#helpimnew)   
+[LastSeen](#lastseen)   
+[LeaderboardCompetitionWins](#leaderboardcompetitionwins)   
 [LeaderboardMostGrabbed](#leaderboardmostgrabbed)   
 [LeaderboardMostLiked](#leaderboardmostliked)   
 [LeaderboardPoints](#leaderboardpoints)   
+[LeaderboardSongsPlayed](#leaderboardsongsplayed)   
 [LeaderboardTotalGrabs](#leaderboardtotalgrabs)   
 [LeaderboardTotalLikes](#leaderboardtotallikes)   
+[LeaderboardWeeklyCompetition](#leaderboardweeklycompetition)   
 [MrTLexify](#mrtlexify)   
+[MyCompetitionWins](#mycompetitionwins)   
 [MyMostGrabbed](#mymostgrabbed)   
 [MyMostLiked](#mymostliked)   
 [MyPoints](#mypoints)   
+[MySongsPlayed](#mysongsplayed)   
 [MyStats](#mystats)   
 [MyTotalGrabs](#mytotalgrabs)   
 [MyTotalLikes](#mytotallikes)   
+[MyWeeklyCompetitionScore](#myweeklycompetitionscore)   
 [NextStream](#nextstream)   
 [RCS](#rcs)   
 [Roll](#roll)   
@@ -62,6 +70,20 @@ Arguments that can take multiple variations of a value are show as `<possibility
 [YouTube](#youtube)   
 
 ## Global Commands
+
+### 8ball
+
+_Aliases: [8ball]_
+
+Usage: `.8ball <Question...>
+
+Gives one of the 20 responses an 8 ball has to a given question.
+A message asking for a question will be given if a question was not provided. 
+
+##### Examples
+
+`.8ball Will it rain today?` - Gives a response and tags the calling user.
+
 
 ### AfkKickTime
 
@@ -197,13 +219,47 @@ Displays links and various information that new users to PlugDJ or _The YMCA_ ma
 `.HelpImNew @user1 @user2` - Displays information for new users and tags _user1_ and _user2_ instead of the caller.
 
 
+### LastSeen
+
+_Aliases: [LastSeen]_
+
+Usage: `.LastSeen <Username>|<UserID>`
+
+Gets the duration since a user was last seen doing a non afk action. These actions include joining the room, leaving the
+room, or talking in chat. In the case a user has never been seen in this room, the message 
+`That user does not exist or has never joined this room.` will be displayed instead.
+
+##### Examples
+
+`.LastSeen @user1` - Gets the duration since a user was last seen given a username.
+
+`.LastSeen user1` - Gets the duration since a user was last seen given a username.
+
+`.LastSeen 123456` - Gets the duration since a user was last seen given an id.
+
+
+### LeaderboardCompetitionWins
+
+_Aliases: [LeaderboardCompetitionWins, LCW, LeaderboardWins, LW]_
+
+Usage: `.LeaderboardCompetitionWins [<taggedUsers...>]`
+
+Lists the top five users in descending order who hold the record for the most amount of weekly competition wins.
+
+##### Examples
+
+`.LeaderboardCompetitionWins` - Displays the competition wins leaderboard and tags the calling user.
+
+`.LeaderboardCompetitionWins @user1 @user2` - Displays the competition wins leaderboard and tags _user1_ and _user2_ instead of the caller.
+
+
 ### LeaderboardMostGrabbed
 
 __Aliases__: [_LeaderboardMostGrabbed, LMG_]
 
 __Usage__: `.LeaderboardMostGrabbed [<taggedUsers...>]`
 
-Lists the top three users in descending order who hold the record for an individual songs having the most grabs during a single play.
+Lists the top five users in descending order who hold the record for an individual songs having the most grabs during a single play.
 It is highly recommended one plays a song on stream for a chance to get on this leaderboard.
 
 ##### Examples
@@ -219,7 +275,7 @@ __Aliases__: [_LeaderboardMostLiked, LML_]
 
 __Usage__: `.LeaderboardMostLiked [<taggedUsers...>]`
 
-Lists the top three users in descending order who hold the record for an individual songs having the most likes during a single play.
+Lists the top five users in descending order who hold the record for an individual songs having the most likes during a single play.
 It is highly recommended one plays a song on stream in for a chance to get on this leaderboard.
 
 ##### Examples
@@ -235,7 +291,7 @@ __Aliases__: [_LeaderboardPoints, LP, LeaderboardCurrency, LC_]
 
 __Usage__: `.LeaderboardPoints [<taggedUsers...>]`
 
-Lists the top three users in descending order who currently hold the most points in _The YMCA_
+Lists the top five users in descending order who currently hold the most points in _The YMCA_
 
 ##### Examples
 
@@ -244,13 +300,28 @@ Lists the top three users in descending order who currently hold the most points
 `.LeaderboardPoints @user1 @user2` - Displays the points leaderboard and tags _user1_ and _user2_ instead of the caller.
 
 
+### LeaderboardSongsPlayed
+
+__Aliases__: [_LeaderboardSongsPlayed, LSP_]
+
+__Usage__: `.LeaderboardSongsPlayed [<taggedUsers...>]`
+
+Lists the top five users in descending order who currently hold the most songs played in _The YMCA_
+
+##### Examples
+
+`.LeaderboardSongsPlayed` - Displays the songs played leaderboard and tags the calling user.
+
+`.LeaderboardSongsPlayed @user1 @user2` - Displays the songs played leaderboard and tags _user1_ and _user2_ instead of the caller.
+
+
 ### LeaderboardTotalGrabs
 
 __Aliases__: [_LeaderboardTotalGrabs, LTG_]
 
 __Usage__: `.LeaderboardTotalGrabs [<taggedUsers...>]`
 
-Lists the top three users in descending order who hold the record for the most cumulative amount of grabs over all their played songs.
+Lists the top five users in descending order who hold the record for the most cumulative amount of grabs over all their played songs.
 
 ##### Examples
 
@@ -265,13 +336,29 @@ __Aliases__: [_LeaderboardTotalLikes, LTL_]
 
 __Usage__: `.LeaderboardTotalLikes [<taggedUsers...>]`
 
-Lists the top three users in descending order who hold the record for the most cumulative amount of likes over all their played songs.
+Lists the top five users in descending order who hold the record for the most cumulative amount of likes over all their played songs.
 
 ##### Examples
 
 `.LeaderboardTotalLikes` - Displays the total likes leaderboard and tags the calling user.
 
 `.LeaderboardTotalLikes @user1 @user2` - Displays the total likes leaderboard and tags _user1_ and _user2_ instead of the caller.
+
+
+### LeaderboardWeeklyCompetition
+
+_Aliases: [LeaderboardWeeklyCompetition]_
+
+Usage: `.LeaderboardWeeklyCompetition [<taggedUsers...>]`
+
+Lists the top three users in descending order who have the highest score for the weekly competition.
+The time remaining in the weekly competition is displayed as well.
+
+##### Examples
+
+`.LeaderboardWeeklyCompetition` - Displays the leaderboard for the weekly competition and tags the calling user.
+
+`.LeaderboardWeeklyCompetition @user1 @user2` - Displays the leaderboard for the weekly competition and tags _user1_ and _user2_ instead of the caller.
 
 
 ### MaxSongLength
@@ -304,6 +391,20 @@ Displays links to MrTLexify's various social media platforms, including Twitch, 
 `.MrTLexify @user1 @user2` - Displays Lex's links and tags _user1_ and _user2_ instead of the caller.
 
 
+### MyCompetitionWins
+
+_Aliases: [MyCompetitionWins, MCW]_
+
+Usage: `.MyCompetitionWins`
+
+Displays the callers competition wins, as well as their rank on the leaderboard.
+The user who the caller is trailing is displayed, as well as how far ahead in competition wins they are.
+
+##### Examples
+
+`.MyCompetitionWins` - Displays the callers competition wins  and tags the calling user.
+
+
 ### MyMostGrabbed
 
 __Aliases__: [_MyMostGrabbed, MMG_]
@@ -311,6 +412,7 @@ __Aliases__: [_MyMostGrabbed, MMG_]
 __Usage__: `.MyMostGrabbed`
 
 Displays the maximum number of grabs the user has had at once, as well as the song they played at the time. 
+The user who the caller is trailing is displayed, as well as how far ahead their most grabbed song is.
 The bot will notify the user if they have not played a song before to display as their most grabbed.
 
 ##### Examples
@@ -325,6 +427,7 @@ __Aliases__: [_MyMostLiked, MML_]
 __Usage__: `.MyMostLiked`
 
 Displays the maximum number of likes the user has had at once, as well as the song they played at the time. 
+The user who the caller is trailing is displayed, as well as how far ahead their most liked song is.
 The bot will notify the user if they have not played a song before to display as their most liked.
 
 ##### Examples
@@ -339,10 +442,25 @@ __Aliases__: [_MyPoints, MP, MyCurrency, MC_]
 __Usage__: `.MyPoints`
 
 Displays the number of points the user currently has.
+The user who the caller is trailing is displayed, as well as how far ahead in points they are.
 
 ##### Examples
 
 `.MyPoints` - Displays the callers current points and tags them.
+
+
+### MySongsPlayed
+
+_Aliases: [MySongsPlayed, MSP]_
+
+Usage: `.MySongsPlayed`
+
+Displays the number of songs the user has played.
+The user who the caller is trailing is displayed, as well as how far ahead in points they are.
+
+##### Examples
+
+`.MySongsPlayed` - Displays the callers total number of songs played and tags the calling user.
 
 
 ### MyStats
@@ -351,7 +469,8 @@ __Aliases__: [_MyStats, MS_]
 
 __Usage__: `.MyStats`
 
-Displays a summary of the users stats. This includes their current points, total grabs, most grabbed amount, total likes, and most liked amount.
+Displays a summary of the users stats. This includes their competition wins, total grabs, most grabbed amount, total likes,
+ most liked amount, current points, and total songs played.
 
 ##### Examples
 
@@ -365,6 +484,7 @@ __Aliases__: [_MyTotalGrabs, MTG_]
 __Usage__: `.MyTotalGrabs`
 
 Displays the total number of grabs the user has had.
+The user who the caller is trailing is displayed, as well as how far ahead in grabs they are.
 
 ##### Examples
 
@@ -378,10 +498,25 @@ __Aliases__: [_MyTotalLikes, MTL_]
 __Usage__: `.MyTotalLikes`
 
 Displays the total number of likes the user has had.
+The user who the caller is trailing is displayed, as well as how far ahead in likes they are.
 
 ##### Examples
 
 `.MyTotalLikes` - Displays the callers total likes and tags them.
+
+
+### MyWeeklyCompetitionScore
+
+_Aliases: [MyWeeklyCompetitionScore, MWCS, MyWeeklyScore, MWS]_
+
+Usage: `.MyWeeklyCompetitionScore`
+
+Displays the callers weekly competition score.
+The user who the caller is trailing is displayed, as well as how far ahead in score they are.
+
+##### Examples
+
+`.MyWeeklyCompetitionScore` - Displays the callers current score and tags the calling user.
 
 
 ### NextStream
@@ -421,15 +556,15 @@ Displays the link to download (RCS)[https://rcs.radiant.dj/].
 
 __Aliases__: [_Roll_]
 
-__Usage__: `.Roll [<taggedUsers...>]`
+__Usage__: `.Roll [<UpperLimit=6>]`
 
-Displays a random number between 1 and 6.
+Displays a random number between 1 and the upper limit. The upper limit can range from 1 to 1,000,000. 
 
 ##### Examples
 
-`.Roll` - Displays a number and tags the calling user.
+`.Roll` - Displays a random number between 1 and 6.
 
-`.Roll @user1 @user2` - Displays a number and tags _user1_ and _user2_ instead of the caller.
+`.Roll 1,000,000` - Displays a random number between 1 and 1,000,000.
 
 
 ### Rules

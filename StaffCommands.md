@@ -33,6 +33,7 @@ Arguments that can take multiple variations of a value are show as `<possibility
 [SetAfkKick](#setafkkick)   
 [SetAfkKickTime](#setafkkicktime)   
 [SetAutoHint](#setautohint)  
+[SetAutoRoulette](#setautoroulette)  
 [SetMaxSongLength](#setmaxsonglength)  
 [SetNextStream](#setnextstream)  
 [SetNoSongCooldownBefore](#setnosongcooldownbefore)  
@@ -196,6 +197,21 @@ Enables or disables the bot from giving hints related to the server every five m
 
 `.SetAutoHint on` - Allows the bot to give hints.   
 `.SetAutoHint off` - Disables the bot from giving hints. 
+
+
+### SetAutoRoulette
+
+_Aliases: [SetAutoRoulette]_
+
+Usage: `.SetAutoRoulette on|off`
+
+Enables or disabled auto roulette. A message will be displayed if the AutoRoulette state would not change.
+
+##### Examples
+
+`.SetAutoRoulette on` - Enables auto roulette.
+
+`.SetAutoRoulette off` - Disables auto roulette.
 
 
 ### SetDjCycle

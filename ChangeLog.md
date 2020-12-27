@@ -3,6 +3,74 @@
 Note that the history only includes major and minor versions.
 Patch versions will not be displayed.
 
+## 1.4
+
+### New Features
+
+- Weekly Competitions.
+    - Alternates between total likes, and total grabs.
+    - Start and and on Sunday at midnight (GMT)
+    - Can query leaderboard with `.LeaderboardWeeklyCompetition`
+    - Can query individual stats with `.MyWeeklyCompetitionScore`
+    - Winners get eggplant rewards.
+        - 1st gets 25
+        - 2nd gets 15
+        - 3rd gets 10
+    - First place winner also has competition wins statistic increased.
+    - Winners will be notified when they place in the top 3 by the bot.
+        - If a winner was not online when the competition ended, they will be notified when they next log in.
+    - Leaderboard will be displayed 30 minutes into every hour.
+- Auto Roulette
+    - Automatically runs roulettes every 20 minutes.
+        - Roulettes / lotteries only run when there are 10+ people in the waitlist.
+        - Lotteries are run on the hour.
+    - Toggleable by managers with `SetAutoRoulette`
+    - While Auto Roulette is active roulettes will not be able to be manually started.
+- Stats rework.
+    - Songs Played statistic has been added (Tracked since 1.1)`
+        - Query leaderboard with `.LeaderboardSongsPlayed`
+        - Query individual stats with `.MySongsPlayed`
+    - Competition Wins statistic has been added.
+        - Query leaderboard with `.LeaderboardCompetitionWins`
+        - Query individual stats with `.MyCompetitionWins` 
+    - All personal statistic commands now show ranking, and who is in front of you along with how much.
+    - Leaderboard size has been increased from three to five.
+- Visual changes
+    - Bot username, badges, and icon have now been hidden.
+    - Bot visuals are completely different, and appear more visible or less visible based on the importance of a message to you.
+    - Bot visuals look equivalent to how they would for a ping for a message meant for everyone to see.
+    - Leaderboards, and many other commands now are formatted in a table like fashion. 
+- Misc changes
+    - `.LastSeen` command has been added. Allows one to see when a user was last active.
+    - `.8ball` command has been added.
+    - All commands that took a user argument can now also take the ID of the user instead.
+    - ANY new person that joins the room will now be pinged. This is a change from just level 1 name changes.
+        - Users that have their username start with `NEWUSER` will NOT be pinged.    
+    - `!` can now also be used for commands instead of just `.`.
+    - A notable bug where users with spaces in their names not being able to be identified by the bot in commands has been fixed. 
+    - Three small easter eggs have been added.
+    - The bot is now sentient?
+
+##### Global Commands Added
+
+`8ball` `LastSeen` `.LeaderboardCompetitionWins` `.LeaderboardWeeklyCompetition` `.LeaderboardSongsPlayed` 
+`.MyCompetitionWins` `.MyWeeklyCompetitionScore` `.MySongsPlayed`   
+
+##### Staff Commands Added
+
+`SetAutoRoulette`
+
+### Changes
+
+- `.WhitelistApprove` and `.WhitelistApprove` can now take URLs instead of just IDs.
+- `.Roll` now takes an option argument for the upper limit.
+- Many visual formatting changes for a variety of commands.
+- `.MyStats` contains the information for the new tracked stats.
+
+##### Commands Changed
+
+`.WhitelistApprove`  `.WhitelistReject`  `.Roll`  `.MyStats`
+
 ## 1.3
 
 ### New Features
