@@ -41,7 +41,7 @@ Arguments that can take multiple variations of a value are show as `<possibility
 
 ### BuyBadge
 
-_Aliases: [BuyBadge]_
+_Aliases: [BuyBadge, BB]_
 
 _Cost: 100_
 
@@ -62,7 +62,7 @@ whatever reason, you will receive a message that states the reason why and wheth
 
 ### BuyEmote
 
-_Aliases: [BuyEmote]_
+_Aliases: [BuyEmote, BE]_
 
 _Cost: 50_
 
@@ -85,7 +85,7 @@ was rejected for whatever reason, you will receive a message that states the rea
 
 ### BuyExtraSeconds
 
-_Aliases: [BuyExtraSeconds]_
+_Aliases: [BuyExtraSeconds, BES]_
 
 _Cost: Varies_
 
@@ -105,7 +105,7 @@ played over the song length via this method. A maximum of 1500 seconds can be bo
 
 ### BuyNameColor
 
-_Aliases: [BuyNameColor]_
+_Aliases: [BuyNameColor, BNC]_
 
 _Cost: 250 or 50_
 
@@ -126,7 +126,7 @@ or log into the room stating that your name color has been changed.
 
 ### BuyPosition
 
-_Aliases: [BuyPosition]_
+_Aliases: [BuyPosition, BP]_
 
 _Cost: Varies_
 
@@ -145,7 +145,7 @@ and the wanted position must be lower than the current position the caller has.
 
 ### BuyPrimaryColor
 
-_Aliases: [BuyPrimaryColor]_
+_Aliases: [BuyPrimaryColor, BPC]_
 
 _Cost: 250 or 50_
 
@@ -168,7 +168,7 @@ your primary color has been changed.
 
 ### BuySecondaryColor
 
-_Aliases: [BuySecondaryColor]_
+_Aliases: [BuySecondaryColor, BSC]_
 
 _Cost: 250 or 50_
 
