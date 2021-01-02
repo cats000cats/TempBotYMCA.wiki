@@ -3,6 +3,55 @@
 Note that the history only includes major and minor versions.
 Patch versions will not be displayed.
 
+## 1.5
+
+### New Features
+
+- Transaction commands.
+    - `.Gift` can be used to gift others your points.
+    - `.BuyPrimaryColor` can be used to request a change to ones regular chat color.
+    - `.BuySecondaryColor` can be used to request a change to ones emote chat color.
+    - `.BuyNameColor` can be used to request a change to ones name color. Must be a single color.
+    - `.BuyPosition` can be used to buy a spot in the waitlist.
+    - `.BuyExtraSeconds` can be used to purchase extra seconds to play songs over the max length.
+        - `.MyExtraSeconds` can be used to see how many extra seconds one has.
+    - `.BuyEmote` can be used to request a new personal emote.
+    - `.BuyBadge` can be used to request a personal badge.
+    - `.TransactionCommands` links to the documentation for all transaction commands.
+- Weekly competition changes.
+    - Leaderboard size increased from 3 to 5.
+    - Rewards as now as follows:
+        - 1st: 50 
+        - 2nd: 20
+        - 3rd: 15
+        - 4th: 10
+        - 5th: 5
+- Songs will now be automatically skipped if they are blocked in the US, UK, or Canada
+- Songs will also be skipped if they are unavailable, on either Soundcloud or Youtube.
+- `.SongCheck` can be used to determine if a song is playable or not.
+- Hints are now specific to whitelist help while stream mode is on.
+- Welcome message is changed while stream mode is on.
+- Managers can now be kicked for AFK
+- 2 small EEs were added.
+- 1 multi person EE was added.
+
+##### Global Commands Added
+
+`TransactionCommands` `MyExtraSeconds` `Gift` `BuyPrimaryColor` `BuySecondaryColor` 
+`BuyPosition` `BuyNameColor` `BuyExtraSeconds` `BuyEmote` `BuyBadge` `SongCheck`
+
+##### Staff Commands Added
+
+None.
+
+### Changes
+
+- `.LeaderboardWeeklyCompetition` bumped to display 5 users instead of 3.
+
+##### Commands Changed
+
+`.LeaderboardWeeklyCompetition`
+
 ## 1.4
 
 ### New Features

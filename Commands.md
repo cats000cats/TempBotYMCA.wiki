@@ -46,6 +46,7 @@ Arguments that can take multiple variations of a value are show as `<possibility
 [LeaderboardWeeklyCompetition](#leaderboardweeklycompetition)   
 [MrTLexify](#mrtlexify)   
 [MyCompetitionWins](#mycompetitionwins)   
+[MyExtraSeconds](#myextraseconds)   
 [MyMostGrabbed](#mymostgrabbed)   
 [MyMostLiked](#mymostliked)   
 [MyPoints](#mypoints)   
@@ -60,6 +61,7 @@ Arguments that can take multiple variations of a value are show as `<possibility
 [Rules](#rules)   
 [SongCooldownTime](#songcooldowntime)   
 [SongInfo](#songinfo)   
+[TransactionCommands](#transactioncommands)   
 [Version](#version)  
 [WaitListPosition](#waitlistposition)   
 [WhatsBlackListed](#whatsblacklisted)   
@@ -405,6 +407,20 @@ The user who the caller is trailing is displayed, as well as how far ahead in co
 `.MyCompetitionWins` - Displays the callers competition wins  and tags the calling user.
 
 
+### MyExtraSeconds
+
+_Aliases: [MyExtraSeconds, MES]_
+
+Usage: `.MyExtraSeconds`
+
+Displays the extra seconds one has for song plays. These can be used to play over the maximum song length, up to a maximum
+of 5 minutes over the normal length. See `BuyExtraSeconds` for information on how to acquire extra seconds.
+
+##### Examples
+
+`.MyExtraSeconds` - Displays ones extra seconds and tags the calling user.
+
+
 ### MyMostGrabbed
 
 __Aliases__: [_MyMostGrabbed, MMG_]
@@ -613,6 +629,23 @@ If song cooldowns have been disabled, a message will be displayed stating as suc
 `.SongCooldownTime @user1 @user2` - Displays song cooldown information and tags _user1_ and _user2_ instead of the caller.
 
 
+### SongCheck
+
+_Aliases: [SongCheck, SC]_
+
+Usage: `.SongCheck <SongURL>|<SongID>`
+
+Checks to see if the song can currently be played. In particular, this command checks if the song is available, blacklisted,
+whitelisted (only matters when stream mode is active), over the max song length, is on cooldown, and is available in the
+US, UK, and Canada. If a song is not good to play, this command will notify the caller of why.
+
+##### Examples
+
+`.SongCheck https://www.youtube.com/watch?v=dQw4w9WgXcQ` - Checks playability issues with a song and tags the calling user.
+
+`.SongCheck dQw4w9WgXcQ` - Checks playability issues with a song given a song ID and tags the calling user.
+
+
 ### SongInfo
 
 __Aliases__: [_SongInfo, SI_]
@@ -642,6 +675,21 @@ Displays whether streamer mode is active. If streamer mode is active all songs n
 `.StreamerMode` - Displays whether streamer mode is active.
 
 `.StreamerMode @user1 @user2` - Displays whether streamer mode is active and tags _user1_ and _user2_ instead of the caller.
+
+
+### TransactionCommands
+
+_Aliases: [TransactionCommands, TCMDS, TCM]_
+
+Usage: `.TransactionCommands [<taggedUsers...>]`
+
+Displays a link to the transaction commands (commands that need points to be run) page.
+
+##### Examples
+
+`.TransactionCommands` - Displays a link to the transaction commands and tags the calling user.
+
+`.TransactionCommands @user1 @user2` - Displays a link to the transaction commands and tags _user1_ and _user2_ instead of the caller.
 
 
 ### WaitListPosition
