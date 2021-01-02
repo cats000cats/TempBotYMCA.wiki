@@ -49,7 +49,7 @@ Usage: `.BuyBadge <Description>`
 
 Purchase a custom badge for oneself. The badge can be whatever one wants, provided it is not against TOS.
 `<Description>` should simply be a message that links to the image / gif one wants to have as their badge.
-Note that badges have a size of 24x24 pixels, so make sure the wanted image looks fine when scaled down to that size.
+Note that badges have a size of 30x30 pixels, so make sure the wanted image looks fine when scaled down to that size.
 See the examples below for some examples. Since badges need to be manually added and reviewed, PlugDJ will not be 
 immediately updated with your wanted emote. Once the badge has been added, you will receive a message
 next time you talk or log into the room stating that your badge has been added. In the case your badge was rejected for
