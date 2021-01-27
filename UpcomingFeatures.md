@@ -2,13 +2,15 @@
 
 Have ideas not listed here? Let a staff member know, and they may be added.
 
-## Planned For  v1.6
+## Planned For  v1.7
 
-- ##### Auto Rejoin on Disconnect
-    - Would automatically place the user back in the waitlist in the case they disconnect.
-    - Will track time since disconnect and move them to where they would have been had they not disconnected.
-        - Will not work if their song would have been played during the time they were gone.
-            - If this wasn't the case people could use to artificially delay themselves.
+- ##### Skip on Stuck
+    - Songs will be automatically skipped if they appear to be stuck.
+
+- ##### Improvements to Help Commands
+    - Text tutorials on webpage + comands that link to those pages.
+    - Special welcome message for low levels.
+    - Change hint messages from `.` to `!`, as it is what more people are used to.
 
 ## Planned
    

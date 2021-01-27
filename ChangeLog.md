@@ -3,6 +3,69 @@
 Note that the history only includes major and minor versions.
 Patch versions will not be displayed.
 
+## 1.6
+
+### New Features
+
+- Auto connect on DC
+    - If a user disconnects and rejoins in under 5 minutes, they will be moved back to the spot they should have been at.
+    - The bot emulates the spot the user should be at, so if a player disconnects at spot 5, someone in front delays behind them,
+    another person in front leaves, and a song plays, they will rejoin at spot 2 instead.
+    - If a user would have been up to DJ while they left, they will NOT get their spot back.
+    - Moderator actions in chat have been made more compact to help deal with spam if many people DC.
+- Milestones.
+    - After reaching a certain number for a particular stat, an announcement from the bot is made, and one receives an eggplant reward.
+    - Milestones behave multiplicatively, so if a milestone was 1000, it could also be passed at 2000, 3000, etc.
+        - In the case one passes has multiple milestones simultaneously, the highest milestones reward will be received. 
+        For example, if there was a 1000 and a 2500 milestone, at 5000 the 2500 reward would be received instead of the 1000 milestone reward.
+    - Total Likes Milestones
+        - 1000 - 10 point reward.
+        - 2500 - 25 point reward.
+        - 5000 - 50 point reward.
+        - 10000 - 100 point reward.
+        - 25000 - 175 point reward.
+        - 50000 - 250 point reward.
+    - Total Grabs Milestones
+        - 100 - 10 point reward.
+        - 250 - 25 point reward.
+        - 500 - 50 point reward.
+        - 1000 - 100 point reward.
+        - 2500 - 175 point reward.
+        - 5000 - 250 point reward.
+    - Songs Played Milestones
+        - 100 - 10 point reward.
+        - 250 - 25 point reward.
+        - 500 - 50 point reward.
+        - 1000 - 100 point reward.
+        - 2500 - 175 point reward.
+        - 5000 - 250 point reward.
+- Daily rewards.
+    - `.ClaimDailyReward` allows one to claim a reward once per day.
+        - Can get 3-5 points or 4-5 minutes worth of extra seconds.
+        - Can only be claimed after one played a song that day.
+    - This command keeps track of how many days in a row one has claimed the daily reward.
+- Misc point changes
+    - Every 1-2 hours 3 online users will be selected to get a point for simply being online.
+    - Support has been added for auto roulette to give point rewards, although it is not enabled.
+        - We will see how the economy looks to determine if / how many points should be given.
+- Major improvements to internal tracking information.
+
+##### Global Commands Added
+
+`ClaimDailyReward` 
+
+##### Staff Commands Added
+
+None.
+
+### Changes
+
+- `.SongInfo` now takes an optional URL or ID to query information about a specific song.
+
+##### Commands Changed
+
+`.SongInfo`
+
 ## 1.5
 
 ### New Features
